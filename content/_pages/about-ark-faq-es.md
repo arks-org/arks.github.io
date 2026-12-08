@@ -34,9 +34,9 @@ Los ARK ("Archival Resource Key," claves de recursos de archivo) son *identifica
 
         https://n2t.net/ark:67531/metadc107835/
 
-te lleva a una disertación. Al agregar dos '??' al final del ARK se debería llegar a la descripción del objeto:
+te lleva a una disertación. Al agregar '?info' al final del ARK se debería llegar a la descripción del objeto:
 
-        https://n2t.net/ark:67531/metadc107835/??
+        https://n2t.net/ark:67531/metadc107835/?info
 
 ### ¿Por qué algunos ARK empiezan con "ark:" y otros con "ark:/"?
 
@@ -176,11 +176,11 @@ Las cadenas de identificadores persistentes son típicamente *opacas*, revelando
 
 No se requiere que los ARK sean opacos, pero se recomienda que el nombre del objeto base se haga opaco, ya que tiende a nombrar el foco principal de persistencia. Si alguna cadena [calificadora](#already-ark) sigue ese nombre, es menos importante que sea opaca. Para ayudar a elegir su enfoque de opacidad, es posible que desee considerar la compatibilidad con identificadores heredados y la facilidad de generación y transcripción de cadenas (por ejemplo, brevedad, dígitos de verificación). Se pueden crear nuevas cadenas (minted) con fecha/hora, [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) y generadores de números, así como [minters Noid (Nice Opaque Identifiers)]({{ site.baseurl }}/resources/noid).
 
-Las cadenas opacas son "mudas" y, por lo tanto, difíciles de manejar, por eso los ARK fueron diseñados para ser identificadores "parlantes". Esto significa que si hay [metadata](#metadata), un ARK que llega a su servidor con la [inflexión](#inflection) '?' debería poder hablar de sí misma.
+Las cadenas opacas son "mudas" y, por lo tanto, difíciles de manejar, por eso los ARK fueron diseñados para ser identificadores "parlantes". Esto significa que si hay [metadata](#metadata), un ARK que llega a su servidor con la [inflexión](#inflection) '?info' debería poder hablar de sí misma.
 
 ### ¿Cómo hago que el contenido del servidor sea direccionable con ARK?
 
-Primero, decida cuál será la experiencia del usuario al acceder a sus ARK, por ejemplo, un archivo de hoja de cálculo, un PDF, una imagen, una página de destino llena de metadatos formateados y un rango de opciones, etc. Cualquiera que elija, planifique su servidor para poder responder con metadatos si su ARK debería llegar con un '?' [inflexión](#inflection) después de eso.
+Primero, decida cuál será la experiencia del usuario al acceder a sus ARK, por ejemplo, un archivo de hoja de cálculo, un PDF, una imagen, una página de destino llena de metadatos formateados y un rango de opciones, etc. Cualquiera que elija, planifique su servidor para poder responder con metadatos si su ARK debería llegar con un '?info' [inflexión](#inflection) después de eso.
 
 De lo contrario, servir ARK es como servir URL. Normalmente, las cadenas de URL entrantes *direccionan* (se asignan) al contenido que devuelve su servidor web. Si su servidor reconoce ARK, los ARK entrantes (expresados como URL) deben asignarse al mismo contenido. Un enfoque común es asignar el ARK a la URL utilizando una tabla de software que actualiza cada vez que cambia la URL. En este caso, su servidor está actuando como un *resolvedor local*. Si no desea implementar esto usted mismo, existen [herramientas y servicios de software ARK](#tools) que pueden ayudarlo.
 
@@ -628,7 +628,7 @@ Hay mucho más que decir sobre los metadatos ARK, por ejemplo, aplicar quién, q
 
 ### ¿Qué es una "inflexión" de ARK y en qué se diferencia de la "negociación de contenido"? {#inflection}
 
-Una *inflexión* es un cambio al final de una palabra para expresar un cambio en el significado. Nos permite definir una palabra como "ir" sin definir también "va" y "va". A un ARK que conduce a un objeto, simplemente agregando un '?' hasta el final (el '?' es un ejemplo de una inflexión ARK) nos permite solicitar metadatos sin tener que definir un identificador separado para los metadatos del objeto. Esta simple técnica puede ser utilizada por un humano con un navegador web. El resolvedor N2T admite inflexiones y negociación de contenido.
+Una *inflexión* es un cambio al final de una palabra para expresar un cambio en el significado. Nos permite definir una palabra como "ir" sin definir también "va" y "va". A un ARK que conduce a un objeto, simplemente agregando un '?info' hasta el final (el '?info' es un ejemplo de una inflexión ARK) nos permite solicitar metadatos sin tener que definir un identificador separado para los metadatos del objeto. Esta simple técnica puede ser utilizada por un humano con un navegador web. El resolvedor N2T admite inflexiones y negociación de contenido.
 
 *La negociación de contenido para metadatos* es una técnica de software para solicitar formatos alternativos de un objeto, como el formato PDF o RTF de un archivo HTML. Aunque no fue diseñado para ello, la "negociación de contenido" histórica fue criticada (rebuscada) en ciertos contextos para solicitar metadatos bajo el supuesto sorprendente de que los formatos utilizados a menudo para contener metadatos *son* de hecho metadatos y nunca serán objetos por derecho propio. A diferencia de las inflexiones, la "negociación de contenido para metadatos" no funciona en absoluto para los *objetos* representados en esos formatos (cuya lista está creciendo y se conoce solo por acuerdo privado), ni es lo suficientemente fácil como para ser utilizada directamente por la mayoría de los usuarios humanos.
 
