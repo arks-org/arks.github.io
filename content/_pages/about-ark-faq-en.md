@@ -229,7 +229,17 @@ There are also some vendors, such as [ezid.cdlib.org](https://ezid.cdlib.org), a
 
 No, the ARK identifier is not meant to be a Christian metaphor. "ARK" was chosen primarily as a pronounceable acronym for "Archival Resource Key".
 
-Our logo and acronym may evoke the story of Noah's Ark, which is shared by the Abrahamic faiths of Islam, Judaism, and Christianity, and we would be happy for the ARK identifier to be associated with a trustworthy vessel to help preserve precious things.
+Our logo and acronym may evoke any of the ancient Ark and Great Flood legends,
+including the story of Noah's Ark, which is shared by the Abrahamic faiths of
+Islam, Judaism, and Christianity. We would be happy for the ARK identifier
+to be associated with a trustworthy vessel to help preserve precious things.
+
+{% include content/fig.html
+  url="/assets/images/share/legendary-arks.png"
+  label="Legendary Arks and Floods"
+  alt="Some ancient legends of arks-to-the-rescue during great floods: Noah (Abrahamic religions), Nanabush (Anishinaabe), Manu (Hindu), Utnapishtim (Mesopotamian), Deucalion (Greek)"
+  description="Some ancient legends of arks-to-the-rescue during great floods: Noah (Abrahamic religions), Nanabush (Anishinaabe), Manu (Hindu), Utnapishtim (Mesopotamian), Deucalion (Greek)"
+%}
 
 {% include content/section.html do="changeto" color="warm" label="Beyond the basics" %}
 

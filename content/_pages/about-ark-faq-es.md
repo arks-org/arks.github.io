@@ -215,7 +215,15 @@ También hay algunos proveedores, como [ezid.cdlib.org](https://ezid.cdlib.org/)
 
 No, el identificador ARK no pretende ser una metáfora cristiana. "ARK" se eligió principalmente como acrónimo pronunciable de "Clave de Recurso Archivístico".
 
-Nuestro logotipo y acrónimo pueden evocar la historia del Arca de Noé, compartida por las religiones abrahámicas del islam, el judaísmo y el cristianismo, y nos complacería que el identificador ARK se asociara con un recipiente confiable para ayudar a preservar objetos valiosos.
+Nuestro logotipo y acrónimo pueden evocar cualquiera de las antiguas leyendas sobre el Arca y el Gran Diluvio, incluida la historia del Arca de Noé, compartida por las religiones abrahámicas del islam, el judaísmo y el cristianismo.
+Nos complacería que el identificador ARK se asociara con un recipiente confiable para ayudar a preservar objetos valiosos.
+
+{% include content/fig.html
+  url="/assets/images/share/legendary-arks.png"
+  label="Arcas y Diluvios legendarios"
+  alt="Algunas leyendas antiguas sobre arcas que acuden al rescate durante grandes inundaciones: Noé (religiones abrahámicas), Nanabush (anishinaabe), Manu (hinduismo), Utnapishtim (mesopotamia) y Deucalión (grecia)."
+  description="Algunas leyendas antiguas sobre arcas que acuden al rescate durante grandes inundaciones: Noé (religiones abrahámicas), Nanabush (anishinaabe), Manu (hinduismo), Utnapishtim (mesopotamia) y Deucalión (grecia)."
+%}
 
 {% include content/section.html do="changeto" color="warm" label="Mas allá de lo básico" %}
 
