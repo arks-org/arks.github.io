@@ -18,8 +18,8 @@ Test ARKs should be deleted regularly or else users will get used to them
 being there and they may become attached to them. The longer an identifier is
 in place the harder it can be to withdraw it. For example, the EZID system
 deletes test ARKs older than about two weeks. Duration of any ARK should be
-discoverable from its persistence statement, which is what the “??” inflection
-is designed to return.
+discoverable from its persistence statement, which should be returned by the
+"?info" inflection.
 
 There are two ways to create test ARKs.
 
