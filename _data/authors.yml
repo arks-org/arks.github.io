@@ -111,6 +111,12 @@ luciano-johnson:
   name: #twitter_profile
   info:
 
+mark-shelstad:
+  visible_name: Mark Shelstad
+  url: 
+  name: #twitter_profile
+  info:
+
 omo-oaiya:
   visible_name: Omo Oaiya
   url:
@@ -129,6 +135,18 @@ sefakor-ankora:
   name: #twitter_profile
   info:
 
+teddy-ogilvie:
+  visible_name: Teddy Ogilvie
+  url: 
+  name: #twitter_profile
+  info:
+
+valentine-charles:
+  visible_name: Valentine Charles
+  url: 
+  name: #twitter_profile
+  info:
+
 xavier-levoin:
   visible_name: Xavier Levoin
   url:
@@ -141,8 +159,3 @@ yasiel-perez:
   name: #twitter_profile
   info:
 
-valentine-charles:
-  visible_name: Valentine Charles
-  url: 
-  name: #twitter_profile
-  info:

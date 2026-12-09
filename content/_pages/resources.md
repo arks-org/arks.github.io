@@ -35,12 +35,10 @@ A helpful list of resources, documentation, and services.
 
 {% include content/fig.html url="/assets/images/pages/resources/1089px-Salle_de_lecture_de_la_Bibliotheque_Mazarine_Paris_n1.jpg" label="The Mazarine Library, Paris" alt="A long library reading room with wooden tables and chairs, chandeliers and table lamps, and tall bookshelves lining the walls." description="The Mazarine Library, Paris, which assigns ARKs under the NAAN 61562 (photo by Marie-Lan Nguyen)." %}
 
-## Official ARK logos
+## Official ARK logo
 
-![ARK logo]({{ site.baseurl }}/assets/images/share/arka_logo.png){: width="140" height="140" }
-
-- <a href="{{ site.baseurl }}/assets/images/share/arka_logo.png" download>Download the ARK logo as PNG</a>
-- <a href="{{ site.baseurl }}/assets/images/share/arka_logo.svg" download>Download the ARK logo as SVG</a>
+- <a href="{{ site.baseurl }}/assets/images/share/arka_logo.png" download>Download the ARK logo as PNG</a> <svg class="inline-logo" viewBox="0 0 24 24"><title>ARK Alliance logo</title> <use href="#icon-ark"></use> </svg>
+- <a href="{{ site.baseurl }}/assets/images/share/arka_logo.svg" download>Download the ARK logo as SVG</a> <svg class="inline-logo" viewBox="0 0 24 24"><title>ARK Alliance logo</title> <use href="#icon-ark"></use> </svg>
 
 </div>
 </div>

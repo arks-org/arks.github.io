@@ -33,9 +33,9 @@ ARKs (Archival Resource Keys) are high-functioning _identifiers_ that lead you t
 
               `https://n2t.net/ark:67531/metadc107835/`
 
-gets you to a dissertation, and adding '??' on the end of the ARK should get you to its description:
+gets you to a dissertation, and adding '?info' on the end of the ARK should get you to its description:
 
-              `https://n2t.net/ark:67531/metadc107835/??`
+              `https://n2t.net/ark:67531/metadc107835/?info`
 
 ### Why do some ARKs start with "ark:" and others with "ark:/"?
 
@@ -188,11 +188,11 @@ Persistent identifier strings are typically opaque, deliberately revealing litt
 
 ARKs are not required to be opaque, but it is recommended that the base object name be made opaque, since it tends to name the main focus of persistence. If any [qualifier strings](#already-ark) follow that name, it is less important that they be opaque. To help choose your approach to opacity, you may wish to consider compatibility with legacy identifiers and ease of string generation and transcription (eg, brevity, check digits). New strings can be created (minted) with date/time, [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier), and number generators, as well as [Noid (Nice Opaque Identifiers)]({{ site.baseurl }}/resources/noid) minters. 
 
-Opaque strings are "mute" and therefore can be challenging to use and manage, which is why ARKs were designed to be "talking" identifiers. This means that if there's [metadata](#metadata), an ARK that comes in to your server with the '?' [inflection](#inflection) should be able to talk about itself.
+Opaque strings are "mute" and therefore can be challenging to use and manage, which is why ARKs were designed to be "talking" identifiers. This means that if there's [metadata](#metadata), an ARK that comes in to your server with the '?info' [inflection](#inflection) should be able to talk about itself.
 
 ### How do I make server content addressable with ARKs?
 
-First, decide what the user experience of accessing your ARKs will be, for example, a spreadsheet file, a PDF, an image, a landing page filled with formatted metadata and a range of choices, etc. Whichever you choose, plan for your server to be able to respond with metadata if your ARK should arrive with a '?' [inflection](#inflection) after it.
+First, decide what the user experience of accessing your ARKs will be, for example, a spreadsheet file, a PDF, an image, a landing page filled with formatted metadata and a range of choices, etc. Whichever you choose, plan for your server to be able to respond with metadata if your ARK should arrive with a '?info' [inflection](#inflection) after it.
 
 Otherwise, serving ARKs is like serving URLs. Normally incoming URL strings somehow address (get mapped to) content that your web server returns. If your server is ARK-aware, incoming ARKs (expressed as URLs) must be mapped to the same content. The term "map" here refers to a generic web server software process that associates the incoming URL with content such as a particular file or a database entry. The process varies greatly across servers, but can be thought of abstractly as a lookup in a two-column table: column 1 for each incoming URL and column 2 for the corresponding file, database entry, or another URL.
 
@@ -229,7 +229,17 @@ There are also some vendors, such as [ezid.cdlib.org](https://ezid.cdlib.org), a
 
 No, the ARK identifier is not meant to be a Christian metaphor. "ARK" was chosen primarily as a pronounceable acronym for "Archival Resource Key".
 
-Our logo and acronym may evoke the story of Noah's Ark, which is shared by the Abrahamic faiths of Islam, Judaism, and Christianity, and we would be happy for the ARK identifier to be associated with a trustworthy vessel to help preserve precious things.
+Our logo and acronym may evoke any of the ancient Ark and Great Flood legends,
+including the story of Noah's Ark, which is shared by the Abrahamic faiths of
+Islam, Judaism, and Christianity. We would be happy for the ARK identifier
+to be associated with a trustworthy vessel to help preserve precious things.
+
+{% include content/fig.html
+  url="/assets/images/share/legendary-arks.png"
+  label="Legendary Arks and Floods"
+  alt="Some ancient legends of arks-to-the-rescue during great floods: Noah (Abrahamic religions), Nanabush (Anishinaabe), Manu (Hindu), Utnapishtim (Mesopotamian), Deucalion (Greek)"
+  description="Some ancient legends of arks-to-the-rescue during great floods: Noah (Abrahamic religions), Nanabush (Anishinaabe), Manu (Hindu), Utnapishtim (Mesopotamian), Deucalion (Greek)"
+%}
 
 {% include content/section.html do="changeto" color="warm" label="Beyond the basics" %}
 
@@ -638,9 +648,9 @@ There's much more to say about ARK metadata, for example, applying who, what, wh
 
 ### What is an ARK "inflection" and how does it differ from "content negotiation"? {#inflection}
 
-An _inflection_ is a change to the ending of a word to express a shift in meaning. It permits us to define a word such as "go" without also defining "goes" and "going". To an ARK that leads to an object, simply adding a '?' to the end (the '?' is one example of an ARK inflection) permits us to request metadata without having to define a separate identifier for the object's metadata. This simple technique can be used by a human with a web browser. The N2T resolver supports both inflections and content negotiation.
+An _inflection_ is a change to the ending of a word to express a shift in meaning. It permits us to define a word such as "go" without also defining "goes" and "going". To an ARK that leads to an object, simply adding a '?info' to the end (the '?info' is one example of an ARK inflection) permits us to request metadata without having to define a separate identifier for the object's metadata. This simple technique can be used by a human with a web browser. The N2T resolver supports both inflections and content negotiation.
 
-_Content negotiation for metadata_ is a software technique for requesting alternate formats of an object, such as the PDF or RTF form of an HTML file. Although not designed for it, historic "content negotiation" was kludged (twisted) in certain contexts to request metadata under the startling assumption that formats often used to hold metadata _are_ in fact metadata and will never be objects in their own right. Unlike inflections, "content negotiation for metadata"/doesn't work at all for _objects_ represented in those formats (the list of which is growing and known only by private agreement), nor is it easy enough to be used directly by most human users.
+_Content negotiation for metadata_ is a software technique for requesting alternate formats of an object, such as the PDF or RTF form of an HTML file. Although not designed for it, historic "content negotiation" was kludged (twisted) in certain contexts to request metadata under the startling assumption that formats often used to hold metadata _are_ in fact metadata and will never be objects in their own right. Unlike inflections, "content negotiation for metadata" doesn't work at all for _objects_ represented in those formats (the list of which is growing and known only by private agreement), nor is it easy enough to be used directly by most human users.
 
 Although inflections are commonly associated with ARKs, they are not "owned" by ARKs. Contrary to popular belief, identifiers don't _do_ anything – it's their resolvers that _do_ or _don't_ support such features. So, for example, inflections and [suffix passthrough]({{ site.baseurl }}{{ site.spt_explained }}) are supported by [n2t.net](http://n2t.net) for all identifier types, but not by [doi.org](http://doi.org) or [handle.net](http://handle.net) (which has a related functionality called Template Handles) for any identifier types.
 

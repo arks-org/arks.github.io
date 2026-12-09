@@ -35,9 +35,9 @@ Les ARK (*Archival Resource Key*) sont des **identifiants** de haute performance
 
         https://n2t.net/ark:67531/metadc107835/
 
-vous donne accès à une thèse, et, en ajoutant '??' à la fin de l'ARK, devrait vous amener à sa description :
+vous donne accès à une thèse, et, en ajoutant '?info' à la fin de l'ARK, devrait vous amener à sa description :
 
-        https://n2t.net/ark:67531/metadc107835/??
+        https://n2t.net/ark:67531/metadc107835/?info
 
 ### Pourquoi certaines ARK commencent-ils par « ark: » et d'autres par « ark:/ » ?
 
@@ -184,11 +184,11 @@ Les chaînes de caractères d'identifiants pérennes sont généralement **opaqu
 
 Il n'est pas obligatoire que les ARK soient opaques, mais il est recommandé que le nom de base de l'objet le soit, car il constitue en général le nom du sujet principal de l’effort de pérennisation. Si des [qualificatifs](#already-ark) suivent ce nom, il est moins important qu'ils soient opaques. Pour vous aider à déterminer votre niveau d'opacité, vous pouvez évaluer la compatibilité avec les identifiants hérités et la facilité de génération et de retranscription de la chaîne de caractères (en prenant en compte la compacité, le caractère de contrôle). De nouvelles chaînes de caractères peuvent être générées avec la date et l’heure, un [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier), à l’aide d’un générateur de nombres ou du générateur [Noid (Nice Opaque Identifiers)]({{ site.baseurl }}/resources/noid).
 
-Les chaînes de caractères opaques sont « muettes » et donc difficiles à gérer, c'est pourquoi les ARK ont été conçus pour être des identifiants « parlants ». Cela signifie que s'il existe des [métadonnées](#metadata) sur la ressource, un ARK qui se présente sur votre serveur suivi de [l'inflexion](#inflection) « ? » devrait pouvoir parler de lui-même.
+Les chaînes de caractères opaques sont « muettes » et donc difficiles à gérer, c'est pourquoi les ARK ont été conçus pour être des identifiants « parlants ». Cela signifie que s'il existe des [métadonnées](#metadata) sur la ressource, un ARK qui se présente sur votre serveur suivi de [l'inflexion](#inflection) « ?info » devrait pouvoir parler de lui-même.
 
 ### Comment rendre le contenu du serveur accessible via les ARK ?
 
-Tout d’abord, déterminez ce que sera l’expérience utilisateur lors de l’accès par vos ARK : une feuille de calcul, un PDF, une image, une page d’accueil affichant des métadonnées et plusieurs options ? Quel que soit votre choix, prévoyez que votre serveur retourne des métadonnées si l’ARK arrivait suivi d’une [inflexion](#inflection) « ? ».
+Tout d’abord, déterminez ce que sera l’expérience utilisateur lors de l’accès par vos ARK : une feuille de calcul, un PDF, une image, une page d’accueil affichant des métadonnées et plusieurs options ? Quel que soit votre choix, prévoyez que votre serveur retourne des métadonnées si l’ARK arrivait suivi d’une [inflexion](#inflection) « ?info ».
 
 Pour le reste, résoudre des ARK revient à répondre à des URL. Normalement, les URL entrants **appellent** (ou sont associés à) du contenu renvoyé par votre serveur Web. Si votre serveur est compatible ARK, les ARK entrants (exprimés sous forme d’URL) doivent être associés au même contenu. L’approche habituelle consiste à associer l’ARK à l’URL à l’aide d’une table de données que vous mettez à jour chaque fois que l’URL change. Dans ce cas, votre serveur agit comme un **résolveur local**. Si vous ne souhaitez pas l’implémenter vous-même, il existe des [outils et services logiciels ARK](#tools) qui peuvent vous aider.
 
@@ -219,7 +219,15 @@ On y mentionne également certains éditeurs de logiciels et fournisseurs de ser
 
 Non, l'identifiant ARK n'est pas une métaphore chrétienne. « ARK » a été choisi principalement comme acronyme prononçable pour « Archival Resource Key ».
 
-Notre logo et notre acronyme évoquent peut-être l'histoire de l'Arche de Noé, commune aux religions abrahamiques de l'islam, du judaïsme et du christianisme. Nous serions ravis que l'identifiant ARK soit associé à un récipient fiable pour préserver des objets précieux.
+Notre logo et notre acronyme peuvent évoquer les anciennes légendes concernant l’Arche et le Grand Déluge, y compris l’histoire de l’Arche de Noé, commune aux religions abrahamiques que sont l’islam, le judaïsme et le christianisme.
+Nous serions heureux que l’identifiant ARK soit associé à un contenant fiable, contribuant à la préservation d’objets précieux.
+
+{% include content/fig.html
+  url="/assets/images/share/legendary-arks.png"
+  label="Arches et déluges légendaires"
+  alt="Quelques légendes anciennes évoquant des arches qui viennent au secours lors de grandes inondations : Noé (religions abrahamiques), Nanabush (Anishinaabe), Manu (hindouisme), Utnapishtim (Mésopotamie) et Deucalion (Grèce)."
+  description="Quelques légendes anciennes évoquant des arches qui viennent au secours lors de grandes inondations : Noé (religions abrahamiques), Nanabush (Anishinaabe), Manu (hindouisme), Utnapishtim (Mésopotamie) et Deucalion (Grèce)."
+%}
 
 {% include content/section.html do="changeto" color="warm" label="Pour aller plus loin" %}
 
@@ -630,7 +638,7 @@ Il y a beaucoup à dire sur les métadonnées et ARK (par exemple, sur l’appli
 
 ### Qu'est-ce qu'une « inflexion » et en quoi diffère-t-elle de la « négociation de contenu » ? {#inflection}
 
-Une inflexion est une désinence à la fin d'un mot qui exprime un changement de sens. Cela permet de définir un mot tel que « aller » sans définir également « allez » et « allons ». Pour un ARK qui mène à un objet, ajouter simplement un « ? » à la fin (« ? » est un exemple d'inflexion ARK) nous permet de demander des métadonnées sans avoir à définir un identifiant distinct pour les métadonnées de l'objet. Cette technique simple peut être utilisée par un humain avec un navigateur Web. Le résolveur N2T prend en charge les inflexions et la négociation de contenu.
+Une inflexion est une désinence à la fin d'un mot qui exprime un changement de sens. Cela permet de définir un mot tel que « aller » sans définir également « allez » et « allons ». Pour un ARK qui mène à un objet, ajouter simplement un « ?info » à la fin (« ?info » est un exemple d'inflexion ARK) nous permet de demander des métadonnées sans avoir à définir un identifiant distinct pour les métadonnées de l'objet. Cette technique simple peut être utilisée par un humain avec un navigateur Web. Le résolveur N2T prend en charge les inflexions et la négociation de contenu.
 
 La **négociation de contenu pour les métadonnées** est une technique logicielle permettant de demander d'autres formats d'objet, tels que le format PDF ou RTF d'un fichier HTML. Bien que cela n’ait pas été conçu pour cela, la « négociation de contenu » originelle était détournée dans certains cas pour demander des métadonnées, en considérant curieusement que les formats de fichier souvent utilisés pour exprimer des métadonnées ne pouvaient véhiculer que des métadonnées et jamais des objets à part entière. Contrairement aux inflexions, la « négociation de contenu pour les métadonnées » ne fonctionne pas du tout pour les objets représentés dans ces formats (formats dont la liste ne cesse de s'allonger et n'est connue que par convention tacite) et n'est pas assez simple d’utilisation pour la plupart des usagers humains.
 
