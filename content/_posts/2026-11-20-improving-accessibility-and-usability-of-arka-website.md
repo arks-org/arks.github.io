@@ -4,7 +4,6 @@ redirect_from: blog/improving-accessibility-and-usability-of-arka-website/
 pid: 550
 authors:
   - teddy-ogilvie
-  - mark-shelstad
 date: 2026-11-20
 published: true
 image:
