@@ -18,7 +18,8 @@ the ARK Alliance website.
 
 {% include content/fig.html url=page.image.url description=page.image.alt nocaption=true %}
 
-In October 2026 we introduced some improvements to the ARK Alliance website.
+In October 2026 we introduced some improvements to the [ARK Alliance
+website](https://arks.org).
 These were born out of a project that started in 2025, when we began
 evaluating the accessibility and overall user experience of the site.
 Our goal was two-fold:
