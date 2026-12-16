@@ -42,17 +42,17 @@ chat history indefinitely. As usual, we are open to more members of our
 If you wish to volunteer, please express your interest by filling out [this
 form](https://docs.google.com/forms/d/15bhmP5Z0aOLaTWfXKK0TBTJCOAXuT30hIzfhij-D_oM).
 
-On a lighter note, we began assembling a small of trove of stories about Arks
-and Great Floods. The image accompanying this article shows the legendary Arks
+On a lighter note, we began assembling a small of trove of images of Arks and
+Great Floods. The image accompanying this article shows the legendary Arks
 of (clockwise from the upper left)
 
 * Noah (Abrahamic religions),
-* [Nanabush](https://n2t.net/ark:/65665/ws649d8a541-67bc-4fc9-88bc-f55535ddf0ef) (Anishinaabe tradition -- that link is an ARK!),
+* [Nanabush](https://n2t.net/ark:/65665/ws649d8a541-67bc-4fc9-88bc-f55535ddf0ef) (Anishinaabe tradition -- and that link is an ARK),
 * Manu (from ancient Hindu texts),
 * Utnapishtim (ancient Mesopotamian), and
 * Deucalion (Greek mythology).
 
-We are happy for ARKs (the identifiers) to be associated with trustworthy
-Arks (the boats) that help keep precious things safe in perilous times.
+We are happy for ARKs (identifiers) to be associated with trustworthy Arks
+(boats) that help keep precious things safe in perilous times.
 
 Thank you for supporting ARKA and best wishes for 2027\!
