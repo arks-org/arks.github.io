@@ -60,13 +60,27 @@ EZID.cdlib.org, which in turn stores another copy with the [N2T.net] resolver.
 
 ## Policy statements
 
-The ARK inflection “??” at the en∑scribing Digital Stickiness][persistence
-statements]
+The ARK inflection “?info” at the end of a URL will lead the user to your
+policy statement. As an example, the California Digital Library (CDL) assigns
+identifiers within the ARK domain under the NAAN 13030 and according to the
+following principles:
 
+* No ARK shall be re-assigned; that is, once an ARK-to-object association has been made public, that association shall be considered unique into the indefinite future.
+* To help them age and travel well, the Name part of CDL-assigned ARKs shall contain no widely recognizable semantic information (to the extent possible).
+* CDL-assigned ARKs shall be generated with a terminal check character that guarantees them against single character errors and transposition errors.
+
+Institutions that generate ARKs may want to follow similar principles or
+develop their own assignment policies.
+
+## Additional policy and persistence statement resources
+
+* There is also information available about CDL [Identifier
+  Conventions](https://ezid.cdlib.org/learn/id_concepts).
+* See: [Persistence Statements: Describing Digital
+  Stickiness](https://doi.org/10.5334/dsj-2017-039)
 
 [persistence statements]: https://doi.org/10.5334/dsj-2017-039
 [EZID]: https://ezid.cdlib.org/
 [N2T.net]: https://n2t.net/
-[Identifier Conventions]: https://ezid.cdlib.org/learn/id_concepts
 
 {% include content/section.html do="end" %}

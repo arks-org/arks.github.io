@@ -55,18 +55,24 @@ committed to the long-term preservation of digital information.
 
 Since 2001 over [{{ site.num_ark_orgs }} organizations] across the world
 registered to assign ARKs. As of late 2025, the registry includes
-{{ site.num_national_libs }} national libraries, 215 universities,
-254 archives, 144 museums, 124 journals, and
-59 scientific centers, as well as many other organization types (government
-agencies, vendors, research labs, etc). To register your organization, fill out
-this [online request form].
+
+- {{ site.num_national_libs }} national libraries,
+- 215 universities,
+- 254 archives,
+- 144 museums,
+- 124 journals, and
+- 59 scientific centers,
+
+as well as many other organization types (government agencies, vendors,
+research labs, etc). To register your organization, fill out this [online
+request form].
 
 </div>
 <div class="flex-item" markdown="1">
 
 {% include content/fig.html
-  url="/assets/images/share/naan_growth2025.png"
-  width="70%"
+  url="/assets/images/share/naan_growth2026.png"
+  width="95%"
   label="Growth of ARK-assigning organizations"
   alt="A line graph rises from a few registry records in 2001 to about 1,700 in 2025, accelerating from about 200 in 2014. The horizontal axis is Date and the vertical axis is Number of records."
   description="Growth of ARK-assigning organizations since 2001, measured by the number of NAAN registry records."

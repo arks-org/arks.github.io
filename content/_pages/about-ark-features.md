@@ -135,18 +135,16 @@ Many ARK resolvers, including N2T, support two inflections: characters you can
 add to the end of an ARK URL to return additional information about the
 resource.
 
-With inflection features, each ARK URL should be able to provide 3 things:
+With inflections, each ARK URL should be able to provide 3 things:
 
 -   the object itself,
--   a brief metadata record if you append a single question mark to the ARK, and
--   a maintenance commitment from the current server when you append two
-    question marks.
+-   a brief metadata record if you append "?info" to the ARK, as well as
+-   a maintenance commitment from the current server.
 
-To see inflections in action, visit the following links:
+To see an inflection in action, visit the following links:
 
 -   <https://texashistory.unt.edu/ark:67531/metapth346793/>
--   <https://texashistory.unt.edu/ark:67531/metapth346793/?>
--   <https://texashistory.unt.edu/ark:67531/metapth346793/??>
+-   <https://texashistory.unt.edu/ark:67531/metapth346793/?info>
 
 The metadata returned is determined by the metadata schema and maintenance
 decisions you made when implementing ARKs.
