@@ -37,8 +37,10 @@ A helpful list of resources, documentation, and services.
 
 ## Official ARK logo
 
-- <a href="{{ site.baseurl }}/assets/images/share/arka_logo.png" download>Download the ARK logo as PNG</a> <svg class="inline-logo" viewBox="0 0 24 24"><title>ARK Alliance logo</title> <use href="#icon-ark"></use> </svg>
-- <a href="{{ site.baseurl }}/assets/images/share/arka_logo.svg" download>Download the ARK logo as SVG</a> <svg class="inline-logo" viewBox="0 0 24 24"><title>ARK Alliance logo</title> <use href="#icon-ark"></use> </svg>
+![ARK logo]({{ site.baseurl }}/assets/images/share/arka_logo.png){: width="140" height="140" }
+
+- <a href="{{ site.baseurl }}/assets/images/share/arka_logo.png" download>Download the ARK logo as PNG</a>
+- <a href="{{ site.baseurl }}/assets/images/share/arka_logo.svg" download>Download the ARK logo as SVG</a>
 
 </div>
 </div>
