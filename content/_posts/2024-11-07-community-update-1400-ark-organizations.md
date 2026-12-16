@@ -59,7 +59,7 @@ shoulder rules, extensive metadata, endpoints for `?info` and `?json`, and more.
 [about]({{ "/about" | absolute_url }}) pages for more information on these concepts.
 
 As always we welcome volunteers for our
-[working groups]({{ "/community-groups/" | absolute_url }}): 
+[working groups]({{ "/community/groups/" | absolute_url }}): 
 Outreach, Technical, and NAAN Curation.
 If you wish to volunteer, please express your interest by filling out
 [this form](https://docs.google.com/forms/d/15bhmP5Z0aOLaTWfXKK0TBTJCOAXuT30hIzfhij-D_oM).

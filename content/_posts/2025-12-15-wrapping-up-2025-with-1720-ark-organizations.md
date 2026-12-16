@@ -47,7 +47,7 @@ Some highlights for 2025:
 * In November we hosted a lively open community call with lots of new faces (48 attendees) and short talks from the ARK Alliance, California Digital Library, FamilySearch, and the West and Central African Research and Education Network (WACREN) ([November community call slides](https://docs.google.com/presentation/d/11BLct_FhQIl9jgaFPfpisclrYcjtbYOmhIia9XHDIeo/edit?usp=sharing)). This will be part of an ongoing series of community calls.  
 * Since our last community update, three new volunteers were approved for ARKA working groups: Josefrank Pernalete, Editorial Mar Caribe; Cécile Queffélec, BnF (National Library of France); and Gabriel Silveira Marques, Brazilian Institute of Information in Science. 
 
-As a reminder we are always open to new [working group](https://arks.org/community-groups/) members for Outreach (presentations, document translation, etc.), NAAN curation (request processing), and Technical (software, specifications, support). If you wish to volunteer, please express your interest by filling out [this form](https://docs.google.com/forms/d/15bhmP5Z0aOLaTWfXKK0TBTJCOAXuT30hIzfhij-D_oM).
+As a reminder we are always open to new [working group](https://arks.org/community/groups/) members for Outreach (presentations, document translation, etc.), NAAN curation (request processing), and Technical (software, specifications, support). If you wish to volunteer, please express your interest by filling out [this form](https://docs.google.com/forms/d/15bhmP5Z0aOLaTWfXKK0TBTJCOAXuT30hIzfhij-D_oM).
 
 Thank you for supporting ARKA and best wishes for 2026\!
 
