@@ -37,6 +37,7 @@ committed to the long-term preservation of digital information.
     * <a lang="es" href="https://groups.google.com/g/arks-forum-ib">español/<span lang="pt">português</span></a>
 4.  Follow the ARK Alliance on mastodon [@arks_org@fosstodon.org]
 3.  Follow us on Bluesky [@arks_org.bsky.social]
+4.  Follow us on LinkedIn [@arks-org](https://linkedin.com/company/arks-org)
 5.  Read the ARK Alliance [blog]
 6.  [Sign up for our newsletter][]
 7.  Submit a community news item or blog post using this [online news form];
