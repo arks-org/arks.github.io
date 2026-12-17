@@ -27,7 +27,7 @@ num_ark_orgs: 2000
 num_support_orgs: 47
 num_arks: "15.3 billion"
 num_dois: "417 million"
-num_national_libs: 13
+num_national_libs: 14
 
 list_ark_orgs: "https://cdluc3.github.io/naan_reg_priv/"
 ark_spec_current: "https://datatracker.ietf.org/doc/draft-kunze-ark/"
