@@ -13,7 +13,13 @@ top-level domains. Current data appears when the public registry can be reached.
 {% include content/section.html do="start" color="cool" label="NAAN statistics" %}
 
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/ark-organizations.css">
-<script src="https://d3js.org/d3.v7.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
+
+<!-- using jsDelivr pinned to v7.9.2 to avoid update problems -->
+<script 
+  src="https://cdn.jsdelivr.net/npm/d3@7.9.2/dist/d3.min.js" 
+  integrity="sha384-LxfWGZyh6PaLjBRPf7NWiEYs9Mn0UQ6ZmqbLLZhxlOBBNWF2a2K0Pfc5efkrNnhQ" 
+  crossorigin="anonymous">
+</script>
 
 Every ARK organization has a [Name Assigning Authority Number] (NAAN) listed in
 the public [NAAN registry]. Usually the NAAN representing a Name Assigning
