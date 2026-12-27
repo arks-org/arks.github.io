@@ -11,7 +11,7 @@ image:
   alt: "Some ancient legends of arks-to-the-rescue during great floods: Noah (Abrahamic religions), Nanabush (Anishinaabe), Manu (Hindu), Utnapishtim (Mesopotamian), Deucalion (Greek)"
 ---
 
-2026 has been a banner year for the ARK Alliance. We surpassed 2000 ARK organizations, refined NAAN curation workflow to keep up with incoming requests, redesigned our website, held two open community calls, and presented at several global conferences.
+{% include summary.html text="2026 was a banner year for the ARK Alliance. We surpassed 2000 ARK organizations, refined NAAN curation workflow to keep up with incoming requests, redesigned our website, held two open community calls, and presented at several global conferences." %}
 
 <!--more-->
 
