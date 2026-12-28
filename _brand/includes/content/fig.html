@@ -2,6 +2,8 @@
   Usage:
     {% include content/fig.html url="/assets/images/example.jpg" alt="A concise image description." description="This is an example image." label="Example image" link="https://example.com" nocaption=true %}
   If no alt text is provided, tries to use the first sentence of description.
+  If in a blog post, use absolute_url filter because mailchimp newsletter does
+  not correctly handle relative URLs.
 {% endcomment %}
 
 {% if include.nocaption == nil %}
@@ -16,16 +18,21 @@
   {%- else -%}
     {%- assign alt = include.description | default: "" | strip_html | split: ". " | first -%}
   {%- endif -%}
+  {% if page.collection == "posts" %}
+    {%- assign src_url = include.url | absolute_url -%}
+  {% else %}
+    {%- assign src_url = site.baseurl | append: include.url -%}
+  {% endif %}
   {% if include.link != nil %}
-    <a href="{{ include.link }}" target="_blank" rel="noopener">
+  <a href="{{ include.link }}" target="_blank" rel="noopener">
   {% endif %}
 
-      <img style="display: block; max-width: {{ width }}; height: auto;"
-           src="{{ site.baseurl }}{{ include.url }}"
-           alt="{{ alt | escape }}" />
+    <img style="display: block; max-width: {{ width }}; height: auto;"
+         src="{{ src_url }}"
+         alt="{{ alt | escape }}" />
 
   {% if include.link != nil %}
-    </a>
+  </a>
   {% endif %}
 
   {% if include.nocaption == nil %}
